@@ -237,9 +237,13 @@ export default function App() {
         <footer className="bg-[#0F172A] py-8 text-white dark:border-t dark:border-[#1E293B]">
           <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 text-[13px] text-[#CBD5E1] sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
             <div className="flex items-center gap-2.5">
-              <span className="flex h-7 w-7 items-center justify-center rounded-md bg-[#4F46E5] font-mono text-[11px] font-bold text-white">
-                R
-              </span>
+              <img
+                          src="/assets/img/logo.png"
+                          alt={SITE_CONFIG.appName}
+                          width={32}
+                          height={32}
+                          className="h-8 w-8 shrink-0 rounded-lg object-contain"
+                        />
               <span>
                 <strong className="font-bold text-white">{SITE_CONFIG.appName}</strong> —{' '}
                 {SITE_CONFIG.fullName} oleh{' '}
